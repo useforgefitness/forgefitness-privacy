@@ -1,6 +1,6 @@
 # Forge Fitness Privacy Policy
 
-**Effective date: October 2, 2026**
+**Effective date: October 15, 2026**
 
 Forge Fitness is built on a simple principle: **your data is yours.**
 There are no accounts and no ads. Your training lives on your phone and
@@ -99,7 +99,7 @@ password. Then:
   renews itself; you reconnect only if it is revoked.
 - Oura's handling of your data is covered by
   [Oura's privacy policy](https://ouraring.com/privacy-policy).
-- Disconnecting (☰ menu, Fitness tracker, Oura Ring, Disconnect) deletes
+- Disconnecting (Recover, Your tracker, Oura Ring, Disconnect) deletes
   the connection from your device immediately.
 - If you never connect Oura, nothing is sent to Oura or to its relay.
 
@@ -126,7 +126,7 @@ never sees your WHOOP email or password. Then:
   app renews it through the same relay, which again keeps nothing.
 - WHOOP's handling of your data is covered by
   [WHOOP's privacy policy](https://www.whoop.com/privacy/).
-- Disconnecting (☰ menu, Fitness tracker, WHOOP, Disconnect) deletes the
+- Disconnecting (Recover, Your tracker, WHOOP, Disconnect) deletes the
   connection from your device immediately.
 - If you never connect WHOOP, the relay is never contacted.
 
@@ -181,8 +181,8 @@ message:
 
 ## Sharing with a trainer (optional)
 
-If you choose to share your training with a trainer (☰ menu, Personal
-Training), the app writes one record to Apple's iCloud infrastructure for
+If you choose to share your training with a trainer (Connect, Your
+trainer), the app writes one record to Apple's iCloud infrastructure for
 this app containing only the categories you tick: your program, upcoming
 sessions, recent sessions, every set, effort (RPE), adherence, progress,
 your notes, and, only if you turn it on separately, last night's sleep,
@@ -215,17 +215,9 @@ shared with friends or with a trainer; the coach sees your targets and
 today's totals only while its food switch is on. Don't use the feature,
 and no photo is ever sent.
 
-## Voice logging (optional)
-
-If you log a set by voice, Apple's speech recognition turns what you say
-into text, on your iPhone where the phone supports it; otherwise Apple
-processes the audio under
-[Apple's privacy policy](https://www.apple.com/legal/privacy/). Forge
-keeps only the set it logs.
-
 ## Calendar (optional)
 
-If you turn on calendar sync (☰ menu, Settings, Calendar), Forge adds
+If you turn on calendar sync (You, Settings, Calendar), Forge adds
 your training days as events to the calendars you choose. Those calendars
 (iCloud, Google or another account on your phone) store and sync the
 events like any other.
@@ -235,7 +227,7 @@ events like any other.
 When your phone's time zone changes, Forge asks whether you're
 traveling, and keeps that record of time zones on this phone.
 
-If you turn on "Trips in your own time zone" (☰ menu, Settings, Noticing
+If you turn on "Trips in your own time zone" (You, Settings, Noticing
 a trip), Forge also checks your **approximate** location once a day when
 you open it, to tell home from away. It never tracks you in the
 background, keeps these places on this phone only, and never sends them
@@ -380,8 +372,8 @@ friends leaderboard, email us and we will remove their card.
 
 ## Deleting your data
 
-Delete any workout from Workout history (☰ menu) or from its day on the
-Today screen. Deleting the app removes everything on that phone. Your
+Delete any workout from Workout history (Train, Progress) or from its day
+on the Train screen. Deleting the app removes everything on that phone. Your
 iCloud copy stays in your own iCloud until you delete it there, from your
 iPhone's iCloud storage settings. Stopping a trainer share deletes that
 record, and turning recovery sharing off deletes what friends could see.
