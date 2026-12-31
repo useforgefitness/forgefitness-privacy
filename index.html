@@ -36,8 +36,8 @@
     <p class="eyebrow">Forge Fitness</p>
     <h1>Forge Fitness Privacy Policy</h1>
     <ul class="dates">
-      <li><span class="k">Effective date:</span> November 29, 2026</li>
-      <li><span class="k">Last updated:</span> December 5, 2026</li>
+      <li><span class="k">Effective date:</span> December 30, 2026</li>
+      <li><span class="k">Last updated:</span> December 30, 2026</li>
     </ul>
     </div>
   </div>
@@ -140,7 +140,7 @@
   <li>Body weight, steps, VO2 max and heart rate during sleep from Apple Health (they come back from Apple Health on a new phone)</li>
   <li>Workouts Forge suggests from your watch or ring as "Other training", until you tap Add</li>
   <li>Your Oura and WHOOP connections</li>
-  <li>Your trainer share code, and, if you coach others, their share codes</li>
+  <li>The private half of your phone's trainer key (see "Sharing with a trainer"), and any older trainer share codes</li>
   <li>The time zone your phone was in on each day you opened Forge, your approximate location once a day if you turn that on, and the time of any Airplane Mode note your own Shortcuts automation leaves (see "Travel Mode")</li>
 </ul>
 <p>"Phone only" means Forge does not store it on its server. Some of it can still leave your phone through a feature you choose: a photo you send to the coach or for a food estimate, and today's cycle phase and your Apple Health or typed readings if you let the coach see your readings. Each one is described below. Our server is also built to refuse the items in the "phone only" list, as a second lock behind the app.</p>
@@ -218,10 +218,11 @@
 </section>
 <section id="sharing-with-a-trainer-optional" aria-labelledby="sharing-with-a-trainer-optional-h">
 <h2 id="sharing-with-a-trainer-optional-h">Sharing with a trainer (optional)</h2>
-<p>If you choose to share your training with a trainer (Connect, Your trainer), the app writes a record containing only the categories you tick: your program, upcoming sessions, recent sessions, every set, effort ratings, adherence (including your streak), progress, your notes, and, only if you tick Recovery separately, last night's sleep, HRV, resting heart rate and breathing rate with the recovery result and your training load. Recovery is off until you tick it, and it includes only readings from Apple Health or typed by you. Nothing from an Oura Ring or a WHOOP, or worked out from one, is ever included.</p>
-<p>The record is scrambled (encrypted) on your phone with a key made from a ten-character trainer code that only you and the person you give it to hold. Forge's server stores the scrambled record, the list of category names you ticked (not their contents), when it expires, and, once your trainer connects, their account and the name they typed. We do not keep the code and we do not try to read shares.</p>
-<p>Older test versions of the app also wrote a copy of the share to Apple's iCloud database for Forge, scrambled with an older, weaker key. This version never writes that copy. It deletes the one an older version left the next time it updates your share, and when you delete your account.</p>
-<p>Once a trainer connects, only that trainer can open the server copy; to start over, make a new code. Your trainer reads it in their own copy of Forge Fitness and can change nothing on your phone. Turning a category off rewrites the record without it. A share runs until you stop it or your trainer disconnects, and either one deletes the record. Your trainer can remember or screenshot what they saw; ending the share removes it from Forge, not from them. Never shared this way: your body weight and measurements, cycle log, progress photos, medication context, nutrition targets, or who your friends are. Don't share, and nothing is ever written.</p>
+<p>If you choose to share your training with a trainer (Coach, Trainer), you pick them by their friend code or from your friends, and choose what they see. The app shares only the categories you tick: your program, upcoming sessions, recent sessions, every set, effort ratings, adherence (including your streak), progress, your notes, and, only if you tick Recovery separately, last night's sleep, HRV, resting heart rate and breathing rate with the recovery result and your training load. Recovery is off until you tick it, and it includes only readings from Apple Health or typed by you. Nothing from an Oura Ring or a WHOOP, or worked out from one, is ever included.</p>
+<p><strong>How it is locked.</strong> Each phone signed in to Forge makes its own key. The private half stays in that phone's keychain (and in your iCloud Keychain, if you use it). The public half is stored on Forge's server so a client can lock a share to you. When you share with a trainer, your phone locks (encrypts) the share so that only your trainer's phone can unlock it. Forge cannot unlock it, and neither can friends who know either of your friend codes. Forge's server stores the locked share, the list of category names you ticked (not their contents), your name and your trainer's name as each of you sees the other in the list, and when it was last updated.</p>
+<p>Only you and that trainer can see the share exists, and only their phone can open it. Your trainer reads it in their own copy of Forge Fitness and can change nothing in your log or your plan. Turning a category off rewrites the share without it. A share runs until you stop it or your trainer stops viewing it, and either one deletes it from Forge's server. If your trainer gets a new phone, they see your share again after your phone next updates it. Your trainer can remember or screenshot what they saw; ending the share removes it from Forge, not from them. Never shared this way: your body weight and measurements, cycle log, progress photos, medication context, nutrition targets, or who your friends are. Don't share, and nothing is ever written.</p>
+<p><strong>Workouts from your trainer.</strong> A trainer you share with can send you a workout for a day they pick. Their phone locks it so that only your phone can open it. Forge's server stores the locked workout, the day, your trainer's name as they set it, and whether you started or skipped it, which your trainer can see. It shows on Train that day; nothing is added to your log or plan unless you start it. Only a trainer you already share with can send one. Either of you can delete one at any time, and stopping the share deletes every workout that trainer sent you.</p>
+<p><strong>Older shares.</strong> Shares started before December 30, 2026 used a ten-character trainer code as the key, and keep working until you stop them. Older test versions of the app also wrote a copy of those shares to Apple's iCloud database for Forge, scrambled with an older, weaker key. This version never writes that copy. It deletes the one an older version left the next time it updates the share, and when you delete your account.</p>
 </section>
 <section id="friends-and-the-weekly-league-optional" aria-labelledby="friends-and-the-weekly-league-optional-h">
 <h2 id="friends-and-the-weekly-league-optional-h">Friends and the weekly league (optional)</h2>
@@ -295,7 +296,7 @@
   <li><strong>Oura and WHOOP</strong>: your sign-in to them, made in their own window, if you connect one.</li>
   <li><strong>GitHub</strong> hosts this policy's website and receives your IP address when you visit it.</li>
 </ul>
-<p><strong>People you choose:</strong> the friends you add (your card, and your recovery readings if you turn on sharing), a trainer you give a code to (the categories you tick), and anyone you send a workout card to.</p>
+<p><strong>People you choose:</strong> the friends you add (your card, and your recovery readings if you turn on sharing), a trainer you choose (the categories you tick), and anyone you send a workout card to.</p>
 <p><strong>When the law requires it.</strong> We may disclose information if the law requires it, for example a valid court order, or to protect someone's safety. Where the law allows, we will tell you first. Because your cycle data, photos and coach chats are not on our server, we could not hand them over.</p>
 <p><strong>If the business changes hands.</strong> If Forge or its business is ever sold or merged, your data would pass to the new owner only under this policy, and we would tell you before it happens.</p>
 </section>
@@ -331,7 +332,9 @@
   <li><strong>Something you delete in the app</strong> (a workout, a meal): its contents are removed from our server at once. A small marker saying it was deleted stays for 90 days, so your other devices know to delete it too.</li>
   <li><strong>Cheers and nudges:</strong> 30 days.</li>
   <li><strong>Recovery shared with a friend:</strong> last night's only, replaced as new nights come in, and deleted when you turn sharing off for that friend or remove them.</li>
-  <li><strong>A trainer share:</strong> until you or your trainer ends it; an expired share is removed within 30 days.</li>
+  <li><strong>A trainer share:</strong> until you or your trainer ends it. An older code share that expired is removed within 30 days.</li>
+  <li><strong>Your phone's public trainer key:</strong> for as long as your account exists.</li>
+  <li><strong>A workout from your trainer:</strong> until you or your trainer deletes it, or the share ends.</li>
   <li><strong>Friend-code lookup records</strong> (used to stop code guessing): 2 days.</li>
   <li><strong>Backups:</strong> each daily backup is kept up to 7 days, then erased.</li>
   <li><strong>Request and sign-in logs:</strong> up to 7 days. The record of a signed-in session lasts until you sign out or delete your account.</li>
@@ -363,7 +366,7 @@
 <p>You can delete your account inside the app: You, then your name, Account, Delete account. When you do:</p>
 <ul>
   <li>Forge asks you to confirm twice, then to sign in once more (with Apple, Google or an email code), so nobody else can delete your account from an unlocked phone.</li>
-  <li>Everything for your account is deleted from our server at once: your log, settings, friend card, friend list, cheers, nudges, recovery shares and trainer shares. Your phone also deletes your records in Apple's iCloud database for Forge: your friend card, friend links, recovery shares, the older trainer share, and your recent cheers and nudges.</li>
+  <li>Everything for your account is deleted from our server at once: your log, settings, friend card, friend list, cheers, nudges, recovery shares, trainer shares (yours, and any shared with you), workouts trainers sent you or you sent, and your public trainer key. Your phone also deletes your records in Apple's iCloud database for Forge: your friend card, friend links, recovery shares, the older trainer share, and your recent cheers and nudges.</li>
   <li>If you signed in with Apple, Forge asks Apple to end Forge's connection to your Apple Account.</li>
   <li>Forge asks RevenueCat to delete its record of your purchases.</li>
   <li>Copies in our daily backups expire within 7 days.</li>
@@ -371,7 +374,7 @@
 </ul>
 <p><strong>Deleting your account does not cancel Forge Pro.</strong> Apple bills the subscription. Cancel it in the iPhone's Settings (your name, then Subscriptions). The delete screen reminds you and has a Manage subscription button.</p>
 <p><strong>Deleting the app does not delete your account.</strong> Your data stays on our server so it can come back when you sign in again. To remove it, delete your account in the app first, or email us.</p>
-<p><strong>Smaller deletions:</strong> delete any workout from Workout history (Train, Progress) or from its day on the Train screen. Stopping a trainer share deletes that record, and turning recovery sharing off deletes what friends could see. Removing a friend (on their page in the Connect tab) takes them off your list and deletes the recovery you shared with them.</p>
+<p><strong>Smaller deletions:</strong> delete any workout from Workout history (Train, Progress) or from its day on the Train screen. Stopping a trainer share, or stopping viewing a client's, deletes it, and turning recovery sharing off deletes what friends could see. Removing a friend (on their page in the Connect tab) takes them off your list and deletes the recovery you shared with them.</p>
 <p>If you cannot open the app, email <strong>useforgefitness@gmail.com</strong> from the address on your account and we will delete your account within 30 days.</p>
 </section>
 <section id="moving-from-icloud-people-who-used-forge-before-accounts" aria-labelledby="moving-from-icloud-people-who-used-forge-before-accounts-h">
@@ -398,7 +401,7 @@
 <ul>
   <li>Our service providers, which process it only for us: Supabase (our server) for all of the data above; OpenAI, only when you use the coach (your recovery result and reasons, check-in, calendar notes, streak and training, and, if you allow it, readings, body data and today's cycle phase, and food totals) or food photos (the photo and the estimate); Cloudflare, which passes coach and food requests to OpenAI without keeping them.</li>
   <li>Apple, which stores your friend card (streak, weekly totals and goals, records and top sets) in its iCloud database for Forge for older versions of the app, if you join Friends.</li>
-  <li>People you choose: the friends you add (your friend card, and the recovery readings and result, if you turn on recovery sharing), and a trainer you give a code to (the categories you tick, including recovery only if you tick it).</li>
+  <li>People you choose: the friends you add (your friend card, and the recovery readings and result, if you turn on recovery sharing), and a trainer you choose (the categories you tick, including recovery only if you tick it).</li>
   <li>We have no affiliates that receive it.</li>
 </ul>
 <p><strong>Your consent.</strong> Forge collects health data to provide the features you ask for. Before Forge reads anything from Apple Health, it asks for your consent on its own screen ("Agree &amp; connect") and records that yes and when you gave it; Apple then asks for its own permission. If you choose "Not now", Forge reads nothing from Apple Health. You choose what to log. Sharing health data with a friend, a trainer or the coach each needs a separate step that you take: a per-friend switch that starts off, a Recovery box that starts unticked, and the coach's own screen and switches that start off. You can withdraw any of these at any time, and we stop that sharing at once.</p>
